@@ -23,6 +23,7 @@ $uptime (Allows user to see the amount of time the system has been running)
 To check if the command is internal or external command we need to use the below command
 
 $ type echo (Prints as internal command)
+
 $ type mv (Prints as External Command)
 
 
