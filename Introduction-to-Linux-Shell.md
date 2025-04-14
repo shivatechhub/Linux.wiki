@@ -7,9 +7,11 @@
 # **ECHO Command**
 
 $ echo Hello
+
 Hello
 
 $ echo -n Hello
+
 Hello [~] $
 
 $uptime (Allows user to see the amount of time the system has been running)
