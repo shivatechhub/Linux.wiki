@@ -5,6 +5,7 @@
 * Home directory allows user to store the personal data. 
 
 **# ECHO Command: **
+
 $ echo Hello
 Hello
 
