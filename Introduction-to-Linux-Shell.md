@@ -4,7 +4,7 @@
 * Default directory is HOME Directory. 
 * Home directory allows user to store the personal data. 
 
-**# ECHO Command: **
+** ECHO Command: **
 
 $ echo Hello
 Hello
