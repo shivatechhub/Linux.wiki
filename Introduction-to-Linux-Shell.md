@@ -17,6 +17,6 @@ Hello [~] $
 $uptime (Allows user to see the amount of time the system has been running)
 
 
-**# Command Types in Linux**
+# **Command Types in Linux**
 
 
